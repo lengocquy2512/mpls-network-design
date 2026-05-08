@@ -1,0 +1,30 @@
+16 proto ldp 
+	nexthop via inet 10.0.14.1 dev p4-eth0 
+	nexthop via inet 10.0.24.1 dev p4-eth1 
+17 proto ldp 
+	nexthop via inet 10.0.34.1 dev p4-eth2 
+	nexthop via inet 10.0.14.1 dev p4-eth0 
+18 proto ldp 
+	nexthop via inet 10.0.34.1 dev p4-eth2 
+	nexthop via inet 10.0.24.1 dev p4-eth1 
+19 via inet 10.0.34.1 dev p4-eth2 proto ldp 
+20 proto ldp 
+	nexthop via inet 10.2.4.1 dev p4-eth3 
+	nexthop via inet 10.0.34.1 dev p4-eth2 
+21 proto ldp 
+	nexthop via inet 10.3.4.1 dev p4-eth4 
+	nexthop via inet 10.0.24.1 dev p4-eth1 
+22 via inet 10.0.24.1 dev p4-eth1 proto ldp 
+23 via inet 10.0.34.1 dev p4-eth2 proto ldp 
+24 via inet 10.2.4.1 dev p4-eth3 proto ldp 
+25 via inet 10.3.4.1 dev p4-eth4 proto ldp 
+26 via inet 10.2.4.1 dev p4-eth3 proto ldp 
+27 via inet 10.3.4.1 dev p4-eth4 proto ldp 
+28 via inet 10.0.14.1 dev p4-eth0 proto ldp 
+29 via inet 10.0.14.1 dev p4-eth0 proto ldp 
+30 proto ldp 
+	nexthop as to 18 via inet 10.0.34.1 dev p4-eth2 
+	nexthop as to 27 via inet 10.0.14.1 dev p4-eth0 
+31 proto ldp 
+	nexthop as to 20 via inet 10.0.34.1 dev p4-eth2 
+	nexthop as to 30 via inet 10.0.14.1 dev p4-eth0 

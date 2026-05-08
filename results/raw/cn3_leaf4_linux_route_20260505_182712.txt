@@ -1,0 +1,38 @@
+default nhid 29 proto ospf metric 20 
+	nexthop via 10.30.8.2 dev leaf4-eth1 weight 1 
+	nexthop via 10.30.7.2 dev leaf4-eth0 weight 1 
+10.30.0.0/30 nhid 29 proto ospf metric 20 
+	nexthop via 10.30.8.2 dev leaf4-eth1 weight 1 
+	nexthop via 10.30.7.2 dev leaf4-eth0 weight 1 
+10.30.1.0/30 nhid 28 via 10.30.7.2 dev leaf4-eth0 proto ospf metric 20 
+10.30.2.0/30 nhid 24 via 10.30.8.2 dev leaf4-eth1 proto ospf metric 20 
+10.30.3.0/30 nhid 28 via 10.30.7.2 dev leaf4-eth0 proto ospf metric 20 
+10.30.4.0/30 nhid 24 via 10.30.8.2 dev leaf4-eth1 proto ospf metric 20 
+10.30.5.0/30 nhid 28 via 10.30.7.2 dev leaf4-eth0 proto ospf metric 20 
+10.30.6.0/30 nhid 24 via 10.30.8.2 dev leaf4-eth1 proto ospf metric 20 
+10.30.7.0/30 dev leaf4-eth0 proto kernel scope link src 10.30.7.1 
+10.30.8.0/30 dev leaf4-eth1 proto kernel scope link src 10.30.8.1 
+10.253.3.1 nhid 29 proto ospf metric 20 
+	nexthop via 10.30.8.2 dev leaf4-eth1 weight 1 
+	nexthop via 10.30.7.2 dev leaf4-eth0 weight 1 
+10.253.3.11 nhid 28 via 10.30.7.2 dev leaf4-eth0 proto ospf metric 20 
+10.253.3.12 nhid 24 via 10.30.8.2 dev leaf4-eth1 proto ospf metric 20 
+10.253.3.21 nhid 29 proto ospf metric 20 
+	nexthop via 10.30.8.2 dev leaf4-eth1 weight 1 
+	nexthop via 10.30.7.2 dev leaf4-eth0 weight 1 
+10.253.3.22 nhid 29 proto ospf metric 20 
+	nexthop via 10.30.8.2 dev leaf4-eth1 weight 1 
+	nexthop via 10.30.7.2 dev leaf4-eth0 weight 1 
+10.253.3.23 nhid 29 proto ospf metric 20 
+	nexthop via 10.30.8.2 dev leaf4-eth1 weight 1 
+	nexthop via 10.30.7.2 dev leaf4-eth0 weight 1 
+10.255.13.0/30 nhid 29 proto ospf metric 20 
+	nexthop via 10.30.8.2 dev leaf4-eth1 weight 1 
+	nexthop via 10.30.7.2 dev leaf4-eth0 weight 1 
+172.16.100.0/24 nhid 29 proto ospf metric 20 
+	nexthop via 10.30.8.2 dev leaf4-eth1 weight 1 
+	nexthop via 10.30.7.2 dev leaf4-eth0 weight 1 
+172.16.110.0/24 nhid 29 proto ospf metric 20 
+	nexthop via 10.30.8.2 dev leaf4-eth1 weight 1 
+	nexthop via 10.30.7.2 dev leaf4-eth0 weight 1 
+172.16.120.0/24 dev br120 proto kernel scope link src 172.16.120.254 

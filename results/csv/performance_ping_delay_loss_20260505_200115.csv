@@ -1,0 +1,2 @@
+timestamp,src,dst,src_branch,dst_branch,src_lan_type,dst_lan_type,dst_ip,tx_packets,rx_packets,success_percent,packet_loss_percent,delay_min_ms,delay_avg_ms,delay_max_ms,delay_mdev_ms,ping_result,raw_file
+2026-05-05T20:01:15,host1,host2,CN1,CN1,Flat,Flat,172.16.10.12,20,20,100.0,0.0,0.051,0.116,0.875,0.175,"Reachable, no packet loss",ping_host1_to_host2_20260505_200115.txt

@@ -1,0 +1,22 @@
+[  5] local 172.16.10.11 port 32890 connected with 172.16.100.11 port 5003 (icwnd/mss/irtt=14/1448/121)
+[  4] local 172.16.10.11 port 32918 connected with 172.16.100.11 port 5003 (icwnd/mss/irtt=14/1448/29)
+[  6] local 172.16.10.11 port 32906 connected with 172.16.100.11 port 5003 (icwnd/mss/irtt=14/1448/116)
+[  7] local 172.16.10.11 port 32932 connected with 172.16.100.11 port 5003 (icwnd/mss/irtt=14/1448/38)
+------------------------------------------------------------
+Client connecting to 172.16.100.11, TCP port 5003
+TCP window size: 85.3 KByte (default)
+------------------------------------------------------------
+[  2] local 172.16.10.11 port 32956 connected with 172.16.100.11 port 5003 (icwnd/mss/irtt=14/1448/26)
+[  8] local 172.16.10.11 port 32974 connected with 172.16.100.11 port 5003 (icwnd/mss/irtt=14/1448/25)
+[  1] local 172.16.10.11 port 32940 connected with 172.16.100.11 port 5003 (icwnd/mss/irtt=14/1448/30)
+[  3] local 172.16.10.11 port 32968 connected with 172.16.100.11 port 5003 (icwnd/mss/irtt=14/1448/26)
+[ ID] Interval       Transfer     Bandwidth
+[  8] 0.0000-20.0165 sec  8969 MBytes  3759 Mbits/sec
+[  6] 0.0000-20.0147 sec  9366 MBytes  3926 Mbits/sec
+[  3] 0.0000-20.0149 sec  9511 MBytes  3986 Mbits/sec
+[  1] 0.0000-20.0147 sec  8631 MBytes  3617 Mbits/sec
+[  5] 0.0000-20.0127 sec  9081 MBytes  3806 Mbits/sec
+[  2] 0.0000-20.0140 sec  11561 MBytes  4846 Mbits/sec
+[  4] 0.0000-20.0148 sec  9320 MBytes  3906 Mbits/sec
+[  7] 0.0000-20.0133 sec  8853 MBytes  3711 Mbits/sec
+[SUM] 0.0000-20.0032 sec  75291 MBytes  31574 Mbits/sec

@@ -1,0 +1,24 @@
+default nhid 24 via 10.30.1.1 dev spine1-eth0 proto ospf metric 20 
+10.30.0.0/30 nhid 24 via 10.30.1.1 dev spine1-eth0 proto ospf metric 20 
+10.30.1.0/30 dev spine1-eth0 proto kernel scope link src 10.30.1.2 
+10.30.2.0/30 nhid 24 via 10.30.1.1 dev spine1-eth0 proto ospf metric 20 
+10.30.3.0/30 dev spine1-eth1 proto kernel scope link src 10.30.3.2 
+10.30.4.0/30 nhid 25 via 10.30.3.1 dev spine1-eth1 proto ospf metric 20 
+10.30.5.0/30 dev spine1-eth2 proto kernel scope link src 10.30.5.2 
+10.30.6.0/30 nhid 26 via 10.30.5.1 dev spine1-eth2 proto ospf metric 20 
+10.30.7.0/30 dev spine1-eth3 proto kernel scope link src 10.30.7.2 
+10.30.8.0/30 nhid 31 via 10.30.7.1 dev spine1-eth3 proto ospf metric 20 
+10.253.3.1 nhid 24 via 10.30.1.1 dev spine1-eth0 proto ospf metric 20 
+10.253.3.12 nhid 39 proto ospf metric 20 
+	nexthop via 10.30.1.1 dev spine1-eth0 weight 1 
+	nexthop via 10.30.3.1 dev spine1-eth1 weight 1 
+	nexthop via 10.30.5.1 dev spine1-eth2 weight 1 
+	nexthop via 10.30.7.1 dev spine1-eth3 weight 1 
+10.253.3.21 nhid 24 via 10.30.1.1 dev spine1-eth0 proto ospf metric 20 
+10.253.3.22 nhid 25 via 10.30.3.1 dev spine1-eth1 proto ospf metric 20 
+10.253.3.23 nhid 26 via 10.30.5.1 dev spine1-eth2 proto ospf metric 20 
+10.253.3.24 nhid 31 via 10.30.7.1 dev spine1-eth3 proto ospf metric 20 
+10.255.13.0/30 nhid 24 via 10.30.1.1 dev spine1-eth0 proto ospf metric 20 
+172.16.100.0/24 nhid 25 via 10.30.3.1 dev spine1-eth1 proto ospf metric 20 
+172.16.110.0/24 nhid 26 via 10.30.5.1 dev spine1-eth2 proto ospf metric 20 
+172.16.120.0/24 nhid 31 via 10.30.7.1 dev spine1-eth3 proto ospf metric 20 

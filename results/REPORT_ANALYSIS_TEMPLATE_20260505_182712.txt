@@ -1,0 +1,15 @@
+PHÂN TÍCH KẾT QUẢ THỰC NGHIỆM MẠNG
+
+1. Bảng thống kê hiệu năng mạng
+Sử dụng REPORT_SUMMARY_performance_*.csv để trình bày Throughput, Delay, Packet loss và Jitter. Với Throughput, đối chiếu thêm performance_throughput_*.csv để xem duration, số luồng TCP song song, Mbps/Gbps và kết luận thông lượng. Với Jitter, đối chiếu thêm performance_jitter_udp_*.csv để xem băng thông UDP mục tiêu, throughput UDP thực tế, jitter, UDP loss và kết luận ổn định.
+
+2. Đồ thị so sánh hiệu năng
+- throughput_comparison_*.png: so sánh throughput giữa các chi nhánh.
+- delay_packet_loss_*.png: so sánh độ trễ và packet loss.
+- stress_packet_loss_*.png: thể hiện packet loss khi tải mạng tăng.
+
+3. Phân tích ảnh hưởng của kiến trúc LAN
+CN1 là mạng phẳng nên đơn giản và ít tầng xử lý. CN2 dùng kiến trúc 3 lớp với VLAN, phù hợp quản trị và mở rộng hơn nhưng có thêm trunk/inter-VLAN routing. CN3 dùng Leaf-Spine L3 với OSPF, có nhiều đường uplink và phù hợp đánh giá tính ổn định. Dùng cn3_ospf_check_*.csv để chứng minh OSPF nội bộ CN3 hoạt động.
+
+4. Đánh giá hoạt động MPLS
+Dùng mpls_check_*.csv để kiểm tra OSPF/LDP/MPLS trên P/PE. Dùng mpls_traceroute_paths_*.csv và raw traceroute để phân tích đường đi của gói tin. Nếu traceroute không hiển thị trực tiếp MPLS label thì không kết luận MPLS lỗi, vì Linux/Mininet có thể không decode nhãn trong output traceroute. Bằng chứng chính là OSPF neighbor Full, LDP có neighbor và bảng MPLS có label trong mpls_check_*.csv. MPLS chuyển tiếp dựa trên label trong core, phù hợp mô hình Metro Ethernet/MPLS nhiều chi nhánh.

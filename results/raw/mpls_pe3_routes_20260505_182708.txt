@@ -1,0 +1,9 @@
+10.254.1.1 nhid 56 proto ospf metric 20 
+10.254.1.2 nhid 58  encap mpls  24 via 10.3.4.2 dev pe3-eth1 proto ospf metric 20 
+172.16.10.0/24 nhid 56 proto static metric 20 
+172.16.20.0/24 nhid 58  encap mpls  24 via 10.3.4.2 dev pe3-eth1 proto static metric 20 
+172.16.30.0/24 nhid 58  encap mpls  24 via 10.3.4.2 dev pe3-eth1 proto static metric 20 
+172.16.40.0/24 nhid 58  encap mpls  24 via 10.3.4.2 dev pe3-eth1 proto static metric 20 
+172.16.100.0/24 nhid 10 via 10.255.13.1 dev pe3-eth2 proto static metric 20 
+172.16.110.0/24 nhid 10 via 10.255.13.1 dev pe3-eth2 proto static metric 20 
+172.16.120.0/24 nhid 10 via 10.255.13.1 dev pe3-eth2 proto static metric 20 

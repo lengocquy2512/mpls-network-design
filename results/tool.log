@@ -1,0 +1,585 @@
+[2026-05-04 21:54:28] [ALL] Running ping/delay/loss suite...
+[2026-05-04 21:54:28] [PING] host1(CN1) -> admin1(CN2) 172.16.20.11
+[2026-05-04 21:54:32]   result: loss=0.0%, avg_delay=0.201 ms, mdev=0.179 ms
+[2026-05-04 21:54:32] [PING] host1(CN1) -> web1(CN3) 172.16.100.11
+[2026-05-04 21:54:36]   result: loss=0.0%, avg_delay=0.205 ms, mdev=0.07 ms
+[2026-05-04 21:54:36] [PING] admin1(CN2) -> web1(CN3) 172.16.100.11
+[2026-05-04 21:54:40]   result: loss=0.0%, avg_delay=0.19 ms, mdev=0.047 ms
+[2026-05-04 21:54:40] [PING SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_ping_delay_loss_20260504_215440.csv
+[2026-05-04 21:54:40] [PLOT] /home/kiwi/thu/results/images/delay_packet_loss_20260504_215440.png
+[2026-05-04 21:54:40] [ALL] Running throughput suite...
+[2026-05-04 21:54:40] [THROUGHPUT] host1 -> admin1 172.16.20.11, duration=10s, parallel=4
+[2026-05-04 21:54:51]   throughput=25272.00 Mbps
+[2026-05-04 21:54:51] [THROUGHPUT] host1 -> web1 172.16.100.11, duration=10s, parallel=4
+[2026-05-04 21:55:03]   throughput=27552.00 Mbps
+[2026-05-04 21:55:03] [THROUGHPUT] admin1 -> web1 172.16.100.11, duration=10s, parallel=4
+[2026-05-04 21:55:15]   throughput=22462.00 Mbps
+[2026-05-04 21:55:15] [THROUGHPUT SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_throughput_20260504_215515.csv
+[2026-05-04 21:55:15] [PLOT] /home/kiwi/thu/results/images/throughput_comparison_20260504_215515.png
+[2026-05-04 21:55:15] [ALL] Running jitter suite...
+[2026-05-04 21:55:15] [JITTER UDP] host1 -> admin1 172.16.20.11, duration=10s, bw=20M
+[2026-05-04 21:55:26]   jitter=0.008 ms, udp_loss=0.0%, udp_throughput=21.00 Mbps
+[2026-05-04 21:55:26] [JITTER UDP] host1 -> web1 172.16.100.11, duration=10s, bw=20M
+[2026-05-04 21:55:38]   jitter=0.009 ms, udp_loss=0.0%, udp_throughput=21.00 Mbps
+[2026-05-04 21:55:38] [JITTER UDP] admin1 -> web1 172.16.100.11, duration=10s, bw=20M
+[2026-05-04 21:55:49]   jitter=0.009 ms, udp_loss=0.0%, udp_throughput=21.00 Mbps
+[2026-05-04 21:55:49] [JITTER SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_jitter_udp_20260504_215549.csv
+[2026-05-04 21:55:49] [PLOT] /home/kiwi/thu/results/images/jitter_comparison_20260504_215549.png
+[2026-05-04 21:55:49] [ALL] Running stress suite...
+[2026-05-04 21:55:49] [STRESS] host1 -> admin1 172.16.20.11, duration=20s, parallel=8
+[2026-05-04 21:56:12]   stress_throughput=34556.00 Mbps, stress_loss=0.0%, stress_avg_delay=0.055 ms
+[2026-05-04 21:56:12] [STRESS] host1 -> web1 172.16.100.11, duration=20s, parallel=8
+[2026-05-04 21:56:35]   stress_throughput=32498.00 Mbps, stress_loss=0.0%, stress_avg_delay=0.072 ms
+[2026-05-04 21:56:35] [STRESS] admin1 -> web1 172.16.100.11, duration=20s, parallel=8
+[2026-05-04 21:56:57]   stress_throughput=30251.00 Mbps, stress_loss=0.0%, stress_avg_delay=0.064 ms
+[2026-05-04 21:56:57] [STRESS SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_stress_loss_20260504_215657.csv
+[2026-05-04 21:56:57] [PLOT] /home/kiwi/thu/results/images/stress_packet_loss_20260504_215657.png
+[2026-05-04 21:56:57] [ALL] Running traceroute/MPLS path suite...
+[2026-05-04 21:56:57] [TRACEROUTE] host1 -> admin1 172.16.20.11
+[2026-05-04 21:56:59]   MPLS label shown in traceroute: NO/NOT SHOWN
+[2026-05-04 21:56:59] [TRACEROUTE] host1 -> web1 172.16.100.11
+[2026-05-04 21:57:01]   MPLS label shown in traceroute: NO/NOT SHOWN
+[2026-05-04 21:57:01] [TRACEROUTE] admin1 -> web1 172.16.100.11
+[2026-05-04 21:57:03]   MPLS label shown in traceroute: NO/NOT SHOWN
+[2026-05-04 21:57:03] [TRACEROUTE SUITE] CSV saved: /home/kiwi/thu/results/csv/mpls_traceroute_paths_20260504_215703.csv
+[2026-05-04 21:57:03] [ALL] Running MPLS/OSPF/LDP check...
+[2026-05-04 21:57:03] [MPLS CHECK] Checking OSPF/LDP/MPLS on PE/P routers...
+[2026-05-04 21:57:04]   pe1: OSPF_full=2, LDP_hint=2, MPLS_labels=36
+[2026-05-04 21:57:04]   pe2: OSPF_full=2, LDP_hint=2, MPLS_labels=30
+[2026-05-04 21:57:05]   pe3: OSPF_full=2, LDP_hint=2, MPLS_labels=36
+[2026-05-04 21:57:05]   p1: OSPF_full=4, LDP_hint=4, MPLS_labels=33
+[2026-05-04 21:57:06]   p2: OSPF_full=4, LDP_hint=4, MPLS_labels=33
+[2026-05-04 21:57:06]   p3: OSPF_full=5, LDP_hint=5, MPLS_labels=30
+[2026-05-04 21:57:06]   p4: OSPF_full=5, LDP_hint=5, MPLS_labels=30
+[2026-05-04 21:57:06] [MPLS CHECK] CSV saved: /home/kiwi/thu/results/csv/mpls_check_20260504_215706.csv
+[2026-05-04 21:57:06] [REPORT SUMMARY] CSV saved: /home/kiwi/thu/results/csv/REPORT_SUMMARY_performance_20260504_215706.csv
+[2026-05-04 21:57:06] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-04 22:02:40] [PING] host2(CN1) -> web1(CN3) 172.16.100.11
+[2026-05-04 22:02:44]   result: loss=0.0%, avg_delay=0.242 ms, mdev=0.199 ms
+[2026-05-04 22:02:44] [PING SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_ping_delay_loss_20260504_220244.csv
+[2026-05-04 22:02:44] [PLOT] /home/kiwi/thu/results/images/delay_packet_loss_20260504_220244.png
+[2026-05-04 22:02:44] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-04 22:02:55] [PING] host1(CN1) -> host2(CN1) 172.16.10.12
+[2026-05-04 22:02:59]   result: loss=0.0%, avg_delay=0.152 ms, mdev=0.269 ms
+[2026-05-04 22:02:59] [PING SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_ping_delay_loss_20260504_220259.csv
+[2026-05-04 22:02:59] [PLOT] /home/kiwi/thu/results/images/delay_packet_loss_20260504_220259.png
+[2026-05-04 22:02:59] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-04 22:03:07] [PING] admin1(CN2) -> admin2(CN2) 172.16.20.12
+[2026-05-04 22:03:11]   result: loss=0.0%, avg_delay=0.123 ms, mdev=0.177 ms
+[2026-05-04 22:03:11] [PING SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_ping_delay_loss_20260504_220311.csv
+[2026-05-04 22:03:11] [PLOT] /home/kiwi/thu/results/images/delay_packet_loss_20260504_220311.png
+[2026-05-04 22:03:11] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-04 22:03:17] [PING] host1(CN1) -> admin1(CN2) 172.16.20.11
+[2026-05-04 22:03:21]   result: loss=0.0%, avg_delay=0.212 ms, mdev=0.179 ms
+[2026-05-04 22:03:21] [PING SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_ping_delay_loss_20260504_220321.csv
+[2026-05-04 22:03:22] [PLOT] /home/kiwi/thu/results/images/delay_packet_loss_20260504_220322.png
+[2026-05-04 22:03:22] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-04 22:03:31] [PING] host1(CN1) -> web1(CN3) 172.16.100.11
+[2026-05-04 22:03:35]   result: loss=0.0%, avg_delay=0.197 ms, mdev=0.047 ms
+[2026-05-04 22:03:35] [PING SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_ping_delay_loss_20260504_220335.csv
+[2026-05-04 22:03:35] [PLOT] /home/kiwi/thu/results/images/delay_packet_loss_20260504_220335.png
+[2026-05-04 22:03:35] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-04 22:03:49] [THROUGHPUT] host1 -> web1 172.16.100.11, duration=10s, parallel=4
+[2026-05-04 22:04:01]   throughput=25574.00 Mbps
+[2026-05-04 22:04:01] [THROUGHPUT SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_throughput_20260504_220401.csv
+[2026-05-04 22:04:01] [PLOT] /home/kiwi/thu/results/images/throughput_comparison_20260504_220401.png
+[2026-05-04 22:04:01] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-04 22:04:10] [THROUGHPUT] host1 -> admin1 172.16.20.11, duration=10s, parallel=4
+[2026-05-04 22:04:22]   throughput=26384.00 Mbps
+[2026-05-04 22:04:22] [THROUGHPUT SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_throughput_20260504_220422.csv
+[2026-05-04 22:04:22] [PLOT] /home/kiwi/thu/results/images/throughput_comparison_20260504_220422.png
+[2026-05-04 22:04:22] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-04 22:05:16] [ALL] Running ping/delay/loss suite...
+[2026-05-04 22:05:16] [PING] host1(CN1) -> admin1(CN2) 172.16.20.11
+[2026-05-04 22:05:20]   result: loss=0.0%, avg_delay=0.229 ms, mdev=0.161 ms
+[2026-05-04 22:05:20] [PING] host1(CN1) -> web1(CN3) 172.16.100.11
+[2026-05-04 22:05:24]   result: loss=0.0%, avg_delay=0.217 ms, mdev=0.062 ms
+[2026-05-04 22:05:24] [PING] admin1(CN2) -> web1(CN3) 172.16.100.11
+[2026-05-04 22:05:28]   result: loss=0.0%, avg_delay=0.25 ms, mdev=0.202 ms
+[2026-05-04 22:05:28] [PING SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_ping_delay_loss_20260504_220528.csv
+[2026-05-04 22:05:28] [PLOT] /home/kiwi/thu/results/images/delay_packet_loss_20260504_220528.png
+[2026-05-04 22:05:28] [ALL] Running throughput suite...
+[2026-05-04 22:05:28] [THROUGHPUT] host1 -> admin1 172.16.20.11, duration=10s, parallel=4
+[2026-05-04 22:05:40]   throughput=23187.00 Mbps
+[2026-05-04 22:05:40] [THROUGHPUT] host1 -> web1 172.16.100.11, duration=10s, parallel=4
+[2026-05-04 22:05:51]   throughput=27488.00 Mbps
+[2026-05-04 22:05:51] [THROUGHPUT] admin1 -> web1 172.16.100.11, duration=10s, parallel=4
+[2026-05-04 22:06:03]   throughput=26399.00 Mbps
+[2026-05-04 22:06:03] [THROUGHPUT SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_throughput_20260504_220603.csv
+[2026-05-04 22:06:03] [PLOT] /home/kiwi/thu/results/images/throughput_comparison_20260504_220603.png
+[2026-05-04 22:06:03] [ALL] Running jitter suite...
+[2026-05-04 22:06:03] [JITTER UDP] host1 -> admin1 172.16.20.11, duration=10s, bw=20M
+[2026-05-04 22:06:15]   jitter=0.009 ms, udp_loss=0.0%, udp_throughput=21.00 Mbps
+[2026-05-04 22:06:15] [JITTER UDP] host1 -> web1 172.16.100.11, duration=10s, bw=20M
+[2026-05-04 22:06:26]   jitter=0.01 ms, udp_loss=0.0%, udp_throughput=21.00 Mbps
+[2026-05-04 22:06:26] [JITTER UDP] admin1 -> web1 172.16.100.11, duration=10s, bw=20M
+[2026-05-04 22:06:38]   jitter=0.01 ms, udp_loss=0.0%, udp_throughput=21.00 Mbps
+[2026-05-04 22:06:38] [JITTER SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_jitter_udp_20260504_220638.csv
+[2026-05-04 22:06:38] [PLOT] /home/kiwi/thu/results/images/jitter_comparison_20260504_220638.png
+[2026-05-04 22:06:38] [ALL] Running stress suite...
+[2026-05-04 22:06:38] [STRESS] host1 -> admin1 172.16.20.11, duration=20s, parallel=8
+[2026-05-04 22:07:00]   stress_throughput=32508.00 Mbps, stress_loss=0.0%, stress_avg_delay=0.047 ms
+[2026-05-04 22:07:00] [STRESS] host1 -> web1 172.16.100.11, duration=20s, parallel=8
+[2026-05-04 22:07:23]   stress_throughput=29453.00 Mbps, stress_loss=0.0%, stress_avg_delay=0.061 ms
+[2026-05-04 22:07:23] [STRESS] admin1 -> web1 172.16.100.11, duration=20s, parallel=8
+[2026-05-04 22:07:46]   stress_throughput=30224.00 Mbps, stress_loss=0.0%, stress_avg_delay=0.056 ms
+[2026-05-04 22:07:46] [STRESS SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_stress_loss_20260504_220746.csv
+[2026-05-04 22:07:46] [PLOT] /home/kiwi/thu/results/images/stress_packet_loss_20260504_220746.png
+[2026-05-04 22:07:46] [ALL] Running traceroute/MPLS path suite...
+[2026-05-04 22:07:46] [TRACEROUTE] host1 -> admin1 172.16.20.11
+[2026-05-04 22:07:48]   MPLS label shown in traceroute: NO/NOT SHOWN
+[2026-05-04 22:07:48] [TRACEROUTE] host1 -> web1 172.16.100.11
+[2026-05-04 22:07:50]   MPLS label shown in traceroute: NO/NOT SHOWN
+[2026-05-04 22:07:50] [TRACEROUTE] admin1 -> web1 172.16.100.11
+[2026-05-04 22:07:52]   MPLS label shown in traceroute: NO/NOT SHOWN
+[2026-05-04 22:07:52] [TRACEROUTE SUITE] CSV saved: /home/kiwi/thu/results/csv/mpls_traceroute_paths_20260504_220752.csv
+[2026-05-04 22:07:52] [ALL] Running MPLS/OSPF/LDP check...
+[2026-05-04 22:07:52] [MPLS CHECK] Checking OSPF/LDP/MPLS on PE/P routers...
+[2026-05-04 22:07:52]   pe1: OSPF_full=2, LDP_hint=2, MPLS_labels=36
+[2026-05-04 22:07:53]   pe2: OSPF_full=2, LDP_hint=2, MPLS_labels=30
+[2026-05-04 22:07:53]   pe3: OSPF_full=2, LDP_hint=2, MPLS_labels=36
+[2026-05-04 22:07:54]   p1: OSPF_full=4, LDP_hint=4, MPLS_labels=33
+[2026-05-04 22:07:54]   p2: OSPF_full=4, LDP_hint=4, MPLS_labels=33
+[2026-05-04 22:07:55]   p3: OSPF_full=5, LDP_hint=5, MPLS_labels=30
+[2026-05-04 22:07:55]   p4: OSPF_full=5, LDP_hint=5, MPLS_labels=30
+[2026-05-04 22:07:55] [MPLS CHECK] CSV saved: /home/kiwi/thu/results/csv/mpls_check_20260504_220755.csv
+[2026-05-04 22:07:55] [REPORT SUMMARY] CSV saved: /home/kiwi/thu/results/csv/REPORT_SUMMARY_performance_20260504_220755.csv
+[2026-05-04 22:07:55] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 01:43:49] [CN3 OSPF CHECK] Checking OSPF on CN3 spine/leaf routers...
+[2026-05-05 01:43:49]   ce3: pathspace=ce3cn3, OSPF_full=1, OSPF_routes=20
+[2026-05-05 01:43:50]   spine1: pathspace=s31, OSPF_full=4, OSPF_routes=22
+[2026-05-05 01:43:50]   spine2: pathspace=s32, OSPF_full=4, OSPF_routes=22
+[2026-05-05 01:43:50]   leaf1: pathspace=l31, OSPF_full=3, OSPF_routes=22
+[2026-05-05 01:43:51]   leaf2: pathspace=l32, OSPF_full=2, OSPF_routes=22
+[2026-05-05 01:43:51]   leaf3: pathspace=l33, OSPF_full=2, OSPF_routes=22
+[2026-05-05 01:43:51]   leaf4: pathspace=l34, OSPF_full=2, OSPF_routes=22
+[2026-05-05 01:43:51] [CN3 OSPF CHECK] CSV saved: /home/kiwi/thu/results/csv/cn3_ospf_check_20260505_014351.csv
+[2026-05-05 01:43:51] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 01:46:42] [MPLS CHECK] Checking OSPF/LDP/MPLS on PE/P routers...
+[2026-05-05 01:46:43]   pe1: alias=pea, OSPF_full=2, LDP_hint=2, MPLS_labels=36, branch_routes=7
+[2026-05-05 01:46:43]   pe2: alias=peb, OSPF_full=2, LDP_hint=2, MPLS_labels=30, branch_routes=7
+[2026-05-05 01:46:44]   pe3: alias=pec, OSPF_full=2, LDP_hint=2, MPLS_labels=36, branch_routes=7
+[2026-05-05 01:46:44]   p1: alias=pa, OSPF_full=4, LDP_hint=4, MPLS_labels=33, branch_routes=0
+[2026-05-05 01:46:45]   p2: alias=pb, OSPF_full=4, LDP_hint=4, MPLS_labels=33, branch_routes=0
+[2026-05-05 01:46:45]   p3: alias=pc, OSPF_full=5, LDP_hint=5, MPLS_labels=30, branch_routes=0
+[2026-05-05 01:46:46]   p4: alias=pd, OSPF_full=5, LDP_hint=5, MPLS_labels=30, branch_routes=0
+[2026-05-05 01:46:46] [MPLS CHECK] CSV saved: /home/kiwi/thu/results/csv/mpls_check_20260505_014646.csv
+[2026-05-05 01:46:46] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 01:49:12] [TRACEROUTE] host1 -> admin1 172.16.20.11
+[2026-05-05 01:49:14]   MPLS label shown in traceroute: NO/NOT SHOWN
+[2026-05-05 01:49:14] [TRACEROUTE SUITE] CSV saved: /home/kiwi/thu/results/csv/mpls_traceroute_paths_20260505_014914.csv
+[2026-05-05 01:49:14] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 01:50:25] [TRACEROUTE] host1 -> host2 172.16.10.12
+[2026-05-05 01:50:25]   MPLS label shown in traceroute: NO/NOT SHOWN
+[2026-05-05 01:50:25] [TRACEROUTE SUITE] CSV saved: /home/kiwi/thu/results/csv/mpls_traceroute_paths_20260505_015025.csv
+[2026-05-05 01:50:25] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 01:52:36] [TRACEROUTE] host1 -> host2 172.16.10.12
+[2026-05-05 01:52:36]   MPLS label shown in traceroute: NO/NOT SHOWN
+[2026-05-05 01:52:36] [TRACEROUTE SUITE] CSV saved: /home/kiwi/thu/results/csv/mpls_traceroute_paths_20260505_015236.csv
+[2026-05-05 01:52:36] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 01:52:44] [STRESS] host1 -> admin1 172.16.20.11, duration=20s, parallel=8
+[2026-05-05 01:53:06]   stress_throughput=32748.00 Mbps, stress_loss=0.0%, stress_avg_delay=0.072 ms
+[2026-05-05 01:53:06] [STRESS SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_stress_loss_20260505_015306.csv
+[2026-05-05 01:53:06] [PLOT] /home/kiwi/thu/results/images/stress_packet_loss_20260505_015306.png
+[2026-05-05 01:53:06] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 01:55:05] [JITTER UDP] host1 -> admin1 172.16.20.11, duration=10s, bw=20M
+[2026-05-05 01:55:16]   jitter=0.008 ms, udp_loss=0.0%, udp_throughput=21.00 Mbps
+[2026-05-05 01:55:16] [JITTER SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_jitter_udp_20260505_015516.csv
+[2026-05-05 01:55:16] [PLOT] /home/kiwi/thu/results/images/jitter_comparison_20260505_015516.png
+[2026-05-05 01:55:16] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 01:56:32] [THROUGHPUT] host1 -> admin1 172.16.20.11, duration=10s, parallel=4
+[2026-05-05 01:56:44]   throughput=27006.00 Mbps
+[2026-05-05 01:56:44] [THROUGHPUT SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_throughput_20260505_015644.csv
+[2026-05-05 01:56:44] [PLOT] /home/kiwi/thu/results/images/throughput_comparison_20260505_015644.png
+[2026-05-05 01:56:44] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 01:58:05] [PING] host1(CN1) -> admin1(CN2) 172.16.20.11
+[2026-05-05 01:58:09]   result: loss=0.0%, avg_delay=0.17 ms, mdev=0.116 ms
+[2026-05-05 01:58:09] [PING SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_ping_delay_loss_20260505_015809.csv
+[2026-05-05 01:58:09] [PLOT] /home/kiwi/thu/results/images/delay_packet_loss_20260505_015809.png
+[2026-05-05 01:58:09] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 01:58:48] [ALL] Running ping/delay/loss suite...
+[2026-05-05 01:58:48] [PING] host1(CN1) -> admin1(CN2) 172.16.20.11
+[2026-05-05 01:58:52]   result: loss=0.0%, avg_delay=0.21 ms, mdev=0.225 ms
+[2026-05-05 01:58:52] [PING] host1(CN1) -> web1(CN3) 172.16.100.11
+[2026-05-05 01:58:56]   result: loss=0.0%, avg_delay=0.18 ms, mdev=0.046 ms
+[2026-05-05 01:58:56] [PING] admin1(CN2) -> web1(CN3) 172.16.100.11
+[2026-05-05 01:59:00]   result: loss=0.0%, avg_delay=0.187 ms, mdev=0.04 ms
+[2026-05-05 01:59:00] [PING SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_ping_delay_loss_20260505_015900.csv
+[2026-05-05 01:59:00] [PLOT] /home/kiwi/thu/results/images/delay_packet_loss_20260505_015900.png
+[2026-05-05 01:59:00] [ALL] Running throughput suite...
+[2026-05-05 01:59:00] [THROUGHPUT] host1 -> admin1 172.16.20.11, duration=10s, parallel=4
+[2026-05-05 01:59:12]   throughput=27979.00 Mbps
+[2026-05-05 01:59:12] [THROUGHPUT] host1 -> web1 172.16.100.11, duration=10s, parallel=4
+[2026-05-05 01:59:23]   throughput=30571.00 Mbps
+[2026-05-05 01:59:23] [THROUGHPUT] admin1 -> web1 172.16.100.11, duration=10s, parallel=4
+[2026-05-05 01:59:35]   throughput=23259.00 Mbps
+[2026-05-05 01:59:35] [THROUGHPUT SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_throughput_20260505_015935.csv
+[2026-05-05 01:59:35] [PLOT] /home/kiwi/thu/results/images/throughput_comparison_20260505_015935.png
+[2026-05-05 01:59:35] [ALL] Running jitter suite...
+[2026-05-05 01:59:35] [JITTER UDP] host1 -> admin1 172.16.20.11, duration=10s, bw=20M
+[2026-05-05 01:59:46]   jitter=0.01 ms, udp_loss=0.0%, udp_throughput=21.00 Mbps
+[2026-05-05 01:59:46] [JITTER UDP] host1 -> web1 172.16.100.11, duration=10s, bw=20M
+[2026-05-05 01:59:58]   jitter=0.01 ms, udp_loss=0.0%, udp_throughput=21.00 Mbps
+[2026-05-05 01:59:58] [JITTER UDP] admin1 -> web1 172.16.100.11, duration=10s, bw=20M
+[2026-05-05 02:00:09]   jitter=0.011 ms, udp_loss=0.0%, udp_throughput=21.00 Mbps
+[2026-05-05 02:00:09] [JITTER SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_jitter_udp_20260505_020009.csv
+[2026-05-05 02:00:09] [PLOT] /home/kiwi/thu/results/images/jitter_comparison_20260505_020009.png
+[2026-05-05 02:00:09] [ALL] Running stress suite...
+[2026-05-05 02:00:09] [STRESS] host1 -> admin1 172.16.20.11, duration=20s, parallel=8
+[2026-05-05 02:01:31] [PING - DELAY/LOSS] host1 -> admin1 172.16.20.11
+[2026-05-05 02:01:31]   Purpose: use ICMP ping to measure reachability, packet loss, and RTT delay.
+[2026-05-05 02:01:31]   Path info: host1(CN1 - Flat) -> admin1(CN2 - 3-layer)
+[2026-05-05 02:01:31]   Parameters: count=20, packet_size=56 bytes, interval=0.2s, timeout_per_packet=2s
+[2026-05-05 02:01:35]   packets: transmitted=20, received=20, success=100.0%, loss=0.0%
+[2026-05-05 02:01:35]   delay_rtt: min=0.094 ms, avg=0.193 ms, max=0.958 ms, mdev=0.18 ms
+[2026-05-05 02:01:35]   conclusion: Reachable, no packet loss
+[2026-05-05 02:01:35] [PING SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_ping_delay_loss_20260505_020135.csv
+[2026-05-05 02:01:35] [PLOT] /home/kiwi/thu/results/images/delay_packet_loss_20260505_020135.png
+[2026-05-05 02:01:35] [PING SUMMARY] tested_paths=1, reachable_paths=1, paths_without_packet_loss=1, avg_delay_all_paths=0.193 ms
+[2026-05-05 02:01:35] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 02:02:33] [JITTER UDP] host1 -> admin1 172.16.20.11, duration=10s, target_bw=20M
+[2026-05-05 02:02:33]   Purpose: use UDP iperf to measure jitter, UDP packet loss, and delivered UDP throughput.
+[2026-05-05 02:02:34]   Step 1/3: Start UDP iperf server on destination.
+[2026-05-05 02:02:35]   Step 2/3: Send UDP traffic from source to destination.
+[2026-05-05 02:02:45]   Step 3/3: Stop iperf and parse jitter/loss result.
+[2026-05-05 02:02:45]   target_udp_bandwidth=20M (20.0 Mbps)
+[2026-05-05 02:02:45]   measured: udp_throughput=21.00 Mbps, jitter=0.008 ms, udp_loss=0.0%
+[2026-05-05 02:02:45]   udp_efficiency=105.0%, conclusion=Good UDP stability
+[2026-05-05 02:02:45] [JITTER SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_jitter_udp_20260505_020245.csv
+[2026-05-05 02:02:45] [PLOT] /home/kiwi/thu/results/images/jitter_comparison_20260505_020245.png
+[2026-05-05 02:02:45] [JITTER SUMMARY] tested_paths=1, paths_without_udp_loss=1, good_udp_stability=1
+[2026-05-05 02:02:45] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 02:03:09] [STRESS] host1 -> admin1 172.16.20.11, duration=20s, parallel=8
+[2026-05-05 02:03:09]   Step 1/3: Baseline ping before load, used as normal-condition reference.
+[2026-05-05 02:03:10]   baseline: loss=0.0%, avg_delay=0.259 ms, mdev=0.269 ms
+[2026-05-05 02:03:10]   Step 2/3: Start TCP iperf load in background.
+[2026-05-05 02:03:12]   Step 3/3: Ping while iperf load is running, used as stress-condition measurement.
+[2026-05-05 02:03:33]   stress: throughput=34835.00 Mbps, loss=0.0%, avg_delay=0.061 ms, mdev=0.026 ms
+[2026-05-05 02:03:33]   comparison: loss_increase=0.0%, delay_increase=-0.198 ms
+[2026-05-05 02:03:33]   conclusion: Stable under load
+[2026-05-05 02:03:33] [STRESS SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_stress_loss_20260505_020333.csv
+[2026-05-05 02:03:33] [PLOT] /home/kiwi/thu/results/images/stress_packet_loss_20260505_020333.png
+[2026-05-05 02:03:33] [STRESS SUMMARY] tested_paths=1, paths_without_packet_loss=1, stable_under_load=1
+[2026-05-05 02:03:33] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 02:03:37] [TRACEROUTE] host1 -> admin1 172.16.20.11
+[2026-05-05 02:03:39]   hop_count=6, backbone_hops=1
+[2026-05-05 02:03:39]   path=1:172.16.10.254[CN1 LAN] -> 2:10.255.11.2[CE1-PE1 WAN] -> 3:*[No reply] -> 4:10.2.3.1[MPLS backbone link] -> 5:10.255.12.1[CE2-PE2 WAN] -> 6:172.16.20.11[CN2 LAN]
+[2026-05-05 02:03:39]   MPLS label shown in traceroute: NO/NOT SHOWN
+[2026-05-05 02:03:39]   note: Linux traceroute/Mininet may not decode MPLS labels. Use MPLS/OSPF/LDP Check as the main MPLS proof.
+[2026-05-05 02:03:39] [TRACEROUTE SUITE] CSV saved: /home/kiwi/thu/results/csv/mpls_traceroute_paths_20260505_020339.csv
+[2026-05-05 02:03:39] [TRACEROUTE SUMMARY] tested_paths=1, paths_with_backbone_hops=1, paths_showing_mpls_label=0
+[2026-05-05 02:03:39] [TRACEROUTE SUMMARY] No MPLS label was decoded by traceroute. This is acceptable in Linux/Mininet; verify MPLS using mpls_check_*.csv.
+[2026-05-05 02:03:39] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 02:05:40] [PING - DELAY/LOSS] host1 -> web1 172.16.100.11
+[2026-05-05 02:05:40]   Purpose: use ICMP ping to measure reachability, packet loss, and RTT delay.
+[2026-05-05 02:05:40]   Path info: host1(CN1 - Flat) -> web1(CN3 - 2-layer Leaf-Spine)
+[2026-05-05 02:05:40]   Parameters: count=20, packet_size=56 bytes, interval=0.2s, timeout_per_packet=2s
+[2026-05-05 02:05:44]   packets: transmitted=20, received=20, success=100.0%, loss=0.0%
+[2026-05-05 02:05:44]   delay_rtt: min=0.125 ms, avg=0.266 ms, max=0.91 ms, mdev=0.198 ms
+[2026-05-05 02:05:44]   conclusion: Reachable, no packet loss
+[2026-05-05 02:05:44] [PING SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_ping_delay_loss_20260505_020544.csv
+[2026-05-05 02:05:45] [PLOT] /home/kiwi/thu/results/images/delay_packet_loss_20260505_020545.png
+[2026-05-05 02:05:45] [PING SUMMARY] tested_paths=1, reachable_paths=1, paths_without_packet_loss=1, avg_delay_all_paths=0.266 ms
+[2026-05-05 02:05:45] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 02:05:52] [PING - DELAY/LOSS] host1 -> admin1 172.16.20.11
+[2026-05-05 02:05:52]   Purpose: use ICMP ping to measure reachability, packet loss, and RTT delay.
+[2026-05-05 02:05:52]   Path info: host1(CN1 - Flat) -> admin1(CN2 - 3-layer)
+[2026-05-05 02:05:52]   Parameters: count=20, packet_size=56 bytes, interval=0.2s, timeout_per_packet=2s
+[2026-05-05 02:05:56]   packets: transmitted=20, received=20, success=100.0%, loss=0.0%
+[2026-05-05 02:05:56]   delay_rtt: min=0.104 ms, avg=0.196 ms, max=1.074 ms, mdev=0.204 ms
+[2026-05-05 02:05:56]   conclusion: Reachable, no packet loss
+[2026-05-05 02:05:56] [PING SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_ping_delay_loss_20260505_020556.csv
+[2026-05-05 02:05:56] [PLOT] /home/kiwi/thu/results/images/delay_packet_loss_20260505_020556.png
+[2026-05-05 02:05:56] [PING SUMMARY] tested_paths=1, reachable_paths=1, paths_without_packet_loss=1, avg_delay_all_paths=0.196 ms
+[2026-05-05 02:05:56] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 02:06:36] [THROUGHPUT TCP] host1 -> admin1 172.16.20.11, duration=10s, parallel_streams=4
+[2026-05-05 02:06:36]   Purpose: use TCP iperf to measure maximum usable bandwidth between two branches/endpoints.
+[2026-05-05 02:06:36]   Path info: host1(CN1 - Flat) -> admin1(CN2 - 3-layer)
+[2026-05-05 02:06:36]   Step 1/4: Stop old iperf processes if they exist.
+[2026-05-05 02:06:36]   Step 2/4: Start TCP iperf server on destination.
+[2026-05-05 02:06:37]   Step 3/4: Run TCP iperf client from source.
+[2026-05-05 02:06:47]   Step 4/4: Stop iperf and parse throughput.
+[2026-05-05 02:06:47]   measured_throughput=28956.00 Mbps (28.956 Gbps)
+[2026-05-05 02:06:47]   parallel_streams=4, duration=10s
+[2026-05-05 02:06:47]   conclusion=High throughput
+[2026-05-05 02:06:47] [THROUGHPUT SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_throughput_20260505_020647.csv
+[2026-05-05 02:06:47] [PLOT] /home/kiwi/thu/results/images/throughput_comparison_20260505_020647.png
+[2026-05-05 02:06:47] [THROUGHPUT SUMMARY] tested_paths=1, avg=28956.00 Mbps, min=28956.00 Mbps, max=28956.00 Mbps
+[2026-05-05 02:06:47] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 02:06:51] [JITTER UDP] host1 -> admin1 172.16.20.11, duration=10s, target_bw=20M
+[2026-05-05 02:06:51]   Purpose: use UDP iperf to measure jitter, UDP packet loss, and delivered UDP throughput.
+[2026-05-05 02:06:51]   Step 1/3: Start UDP iperf server on destination.
+[2026-05-05 02:06:52]   Step 2/3: Send UDP traffic from source to destination.
+[2026-05-05 02:07:02]   Step 3/3: Stop iperf and parse jitter/loss result.
+[2026-05-05 02:07:02]   target_udp_bandwidth=20M (20.0 Mbps)
+[2026-05-05 02:07:02]   measured: udp_throughput=21.00 Mbps, jitter=0.008 ms, udp_loss=0.0%
+[2026-05-05 02:07:02]   udp_efficiency=105.0%, conclusion=Good UDP stability
+[2026-05-05 02:07:02] [JITTER SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_jitter_udp_20260505_020702.csv
+[2026-05-05 02:07:03] [PLOT] /home/kiwi/thu/results/images/jitter_comparison_20260505_020703.png
+[2026-05-05 02:07:03] [JITTER SUMMARY] tested_paths=1, paths_without_udp_loss=1, good_udp_stability=1
+[2026-05-05 02:07:03] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 02:07:06] [STRESS] host1 -> admin1 172.16.20.11, duration=20s, parallel=8
+[2026-05-05 02:07:06]   Step 1/3: Baseline ping before load, used as normal-condition reference.
+[2026-05-05 02:07:08]   baseline: loss=0.0%, avg_delay=0.178 ms, mdev=0.047 ms
+[2026-05-05 02:07:08]   Step 2/3: Start TCP iperf load in background.
+[2026-05-05 02:07:09]   Step 3/3: Ping while iperf load is running, used as stress-condition measurement.
+[2026-05-05 02:07:30]   stress: throughput=36270.00 Mbps, loss=0.0%, avg_delay=0.046 ms, mdev=0.011 ms
+[2026-05-05 02:07:30]   comparison: loss_increase=0.0%, delay_increase=-0.132 ms
+[2026-05-05 02:07:30]   conclusion: Stable under load
+[2026-05-05 02:07:30] [STRESS SUITE] CSV saved: /home/kiwi/thu/results/csv/performance_stress_loss_20260505_020730.csv
+[2026-05-05 02:07:31] [PLOT] /home/kiwi/thu/results/images/stress_packet_loss_20260505_020731.png
+[2026-05-05 02:07:31] [STRESS SUMMARY] tested_paths=1, paths_without_packet_loss=1, stable_under_load=1
+[2026-05-05 02:07:31] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 02:07:35] [TRACEROUTE] host1 -> admin1 172.16.20.11
+[2026-05-05 02:07:37]   hop_count=6, backbone_hops=1
+[2026-05-05 02:07:37]   path=1:172.16.10.254[CN1 LAN] -> 2:10.255.11.2[CE1-PE1 WAN] -> 3:*[No reply] -> 4:10.2.3.1[MPLS backbone link] -> 5:10.255.12.1[CE2-PE2 WAN] -> 6:172.16.20.11[CN2 LAN]
+[2026-05-05 02:07:37]   MPLS label shown in traceroute: NO/NOT SHOWN
+[2026-05-05 02:07:37]   note: Linux traceroute/Mininet may not decode MPLS labels. Use MPLS/OSPF/LDP Check as the main MPLS proof.
+[2026-05-05 02:07:37] [TRACEROUTE SUITE] CSV saved: /home/kiwi/thu/results/csv/mpls_traceroute_paths_20260505_020737.csv
+[2026-05-05 02:07:37] [TRACEROUTE SUMMARY] tested_paths=1, paths_with_backbone_hops=1, paths_showing_mpls_label=0
+[2026-05-05 02:07:37] [TRACEROUTE SUMMARY] No MPLS label was decoded by traceroute. This is acceptable in Linux/Mininet; verify MPLS using mpls_check_*.csv.
+[2026-05-05 02:07:37] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 02:07:47] [TRACEROUTE] host1 -> web1 172.16.100.11
+[2026-05-05 02:07:49]   hop_count=10, backbone_hops=1
+[2026-05-05 02:07:49]   path=1:172.16.10.254[CN1 LAN] -> 2:10.255.11.2[CE1-PE1 WAN] -> 3:*[No reply] -> 4:*[No reply] -> 5:10.3.4.1[MPLS backbone link] -> 6:10.255.13.1[CE3-PE3 WAN] -> 7:10.30.0.2[Unknown/Transit] -> 8:10.30.2.2[Unknown/Transit] -> 9:10.30.4.1[Unknown/Transit] -> 10:172.16.100.11[CN3 LAN]
+[2026-05-05 02:07:49]   MPLS label shown in traceroute: NO/NOT SHOWN
+[2026-05-05 02:07:49]   note: Linux traceroute/Mininet may not decode MPLS labels. Use MPLS/OSPF/LDP Check as the main MPLS proof.
+[2026-05-05 02:07:49] [TRACEROUTE SUITE] CSV saved: /home/kiwi/thu/results/csv/mpls_traceroute_paths_20260505_020749.csv
+[2026-05-05 02:07:49] [TRACEROUTE SUMMARY] tested_paths=1, paths_with_backbone_hops=1, paths_showing_mpls_label=0
+[2026-05-05 02:07:49] [TRACEROUTE SUMMARY] No MPLS label was decoded by traceroute. This is acceptable in Linux/Mininet; verify MPLS using mpls_check_*.csv.
+[2026-05-05 02:07:49] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 02:07:57] [MPLS CHECK] Checking OSPF/LDP/MPLS on PE/P routers...
+[2026-05-05 02:07:58]   pe1: alias=pea, OSPF_full=2, LDP_hint=2, MPLS_labels=36, branch_routes=7
+[2026-05-05 02:07:58]   pe2: alias=peb, OSPF_full=2, LDP_hint=2, MPLS_labels=30, branch_routes=7
+[2026-05-05 02:07:59]   pe3: alias=pec, OSPF_full=2, LDP_hint=2, MPLS_labels=36, branch_routes=7
+[2026-05-05 02:07:59]   p1: alias=pa, OSPF_full=4, LDP_hint=4, MPLS_labels=33, branch_routes=0
+[2026-05-05 02:08:00]   p2: alias=pb, OSPF_full=4, LDP_hint=4, MPLS_labels=33, branch_routes=0
+[2026-05-05 02:08:00]   p3: alias=pc, OSPF_full=5, LDP_hint=5, MPLS_labels=30, branch_routes=0
+[2026-05-05 02:08:00]   p4: alias=pd, OSPF_full=5, LDP_hint=5, MPLS_labels=30, branch_routes=0
+[2026-05-05 02:08:00] [MPLS CHECK] CSV saved: /home/kiwi/thu/results/csv/mpls_check_20260505_020800.csv
+[2026-05-05 02:08:00] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 02:08:03] [CN3 OSPF CHECK] Checking OSPF on CN3 spine/leaf routers...
+[2026-05-05 02:08:04]   ce3: pathspace=ce3cn3, OSPF_full=1, OSPF_routes=20
+[2026-05-05 02:08:04]   spine1: pathspace=s31, OSPF_full=4, OSPF_routes=22
+[2026-05-05 02:08:04]   spine2: pathspace=s32, OSPF_full=4, OSPF_routes=22
+[2026-05-05 02:08:04]   leaf1: pathspace=l31, OSPF_full=3, OSPF_routes=22
+[2026-05-05 02:08:05]   leaf2: pathspace=l32, OSPF_full=2, OSPF_routes=22
+[2026-05-05 02:08:05]   leaf3: pathspace=l33, OSPF_full=2, OSPF_routes=22
+[2026-05-05 02:08:05]   leaf4: pathspace=l34, OSPF_full=2, OSPF_routes=22
+[2026-05-05 02:08:05] [CN3 OSPF CHECK] CSV saved: /home/kiwi/thu/results/csv/cn3_ospf_check_20260505_020805.csv
+[2026-05-05 02:08:05] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/thu/results
+[2026-05-05 17:46:23] [CN3 OSPF CHECK] Checking OSPF on CN3 spine/leaf routers...
+[2026-05-05 17:46:23]   ce3: pathspace=ce3cn3, OSPF_full=1, OSPF_routes=20
+[2026-05-05 17:46:23]   spine1: pathspace=s31, OSPF_full=4, OSPF_routes=22
+[2026-05-05 17:46:24]   spine2: pathspace=s32, OSPF_full=4, OSPF_routes=22
+[2026-05-05 17:46:24]   leaf1: pathspace=l31, OSPF_full=3, OSPF_routes=22
+[2026-05-05 17:46:24]   leaf2: pathspace=l32, OSPF_full=2, OSPF_routes=22
+[2026-05-05 17:46:25]   leaf3: pathspace=l33, OSPF_full=2, OSPF_routes=22
+[2026-05-05 17:46:25]   leaf4: pathspace=l34, OSPF_full=2, OSPF_routes=22
+[2026-05-05 17:46:25] [CN3 OSPF CHECK] CSV saved: /home/kiwi/tkm_final/results/csv/cn3_ospf_check_20260505_174625.csv
+[2026-05-05 17:46:25] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/tkm_final/results
+[2026-05-05 17:55:40] [MPLS CHECK] Checking OSPF/LDP/MPLS on PE/P routers...
+[2026-05-05 17:55:40]   pe1: alias=pea, OSPF_full=2, LDP_hint=2, MPLS_labels=36, branch_routes=7
+[2026-05-05 17:55:41]   pe2: alias=peb, OSPF_full=2, LDP_hint=2, MPLS_labels=30, branch_routes=7
+[2026-05-05 17:55:41]   pe3: alias=pec, OSPF_full=2, LDP_hint=2, MPLS_labels=36, branch_routes=7
+[2026-05-05 17:55:42]   p1: alias=pa, OSPF_full=4, LDP_hint=4, MPLS_labels=33, branch_routes=0
+[2026-05-05 17:55:42]   p2: alias=pb, OSPF_full=4, LDP_hint=4, MPLS_labels=33, branch_routes=0
+[2026-05-05 17:55:43]   p3: alias=pc, OSPF_full=5, LDP_hint=5, MPLS_labels=30, branch_routes=0
+[2026-05-05 17:55:43]   p4: alias=pd, OSPF_full=5, LDP_hint=5, MPLS_labels=30, branch_routes=0
+[2026-05-05 17:55:43] [MPLS CHECK] CSV saved: /home/kiwi/tkm_final/results/csv/mpls_check_20260505_175543.csv
+[2026-05-05 17:55:43] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/tkm_final/results
+[2026-05-05 18:15:52] [TRACEROUTE] host1 -> web1 172.16.100.11
+[2026-05-05 18:15:54]   hop_count=10, backbone_hops=1
+[2026-05-05 18:15:54]   path=1:172.16.10.254[CN1 LAN] -> 2:10.255.11.2[CE1-PE1 WAN] -> 3:*[No reply] -> 4:*[No reply] -> 5:10.3.4.1[MPLS backbone link] -> 6:10.255.13.1[CE3-PE3 WAN] -> 7:10.30.0.2[Unknown/Transit] -> 8:10.30.2.2[Unknown/Transit] -> 9:10.30.3.1[Unknown/Transit] -> 10:172.16.100.11[CN3 LAN]
+[2026-05-05 18:15:54]   MPLS label shown in traceroute: NO/NOT SHOWN
+[2026-05-05 18:15:54]   note: Linux traceroute/Mininet may not decode MPLS labels. Use MPLS/OSPF/LDP Check as the main MPLS proof.
+[2026-05-05 18:15:54] [TRACEROUTE SUITE] CSV saved: /home/kiwi/tkm_final/results/csv/mpls_traceroute_paths_20260505_181554.csv
+[2026-05-05 18:15:54] [TRACEROUTE SUMMARY] tested_paths=1, paths_with_backbone_hops=1, paths_showing_mpls_label=0
+[2026-05-05 18:15:54] [TRACEROUTE SUMMARY] No MPLS label was decoded by traceroute. This is acceptable in Linux/Mininet; verify MPLS using mpls_check_*.csv.
+[2026-05-05 18:15:54] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/tkm_final/results
+[2026-05-05 18:16:00] [TRACEROUTE] host1 -> admin1 172.16.20.11
+[2026-05-05 18:16:02]   hop_count=6, backbone_hops=1
+[2026-05-05 18:16:02]   path=1:172.16.10.254[CN1 LAN] -> 2:10.255.11.2[CE1-PE1 WAN] -> 3:*[No reply] -> 4:10.2.3.1[MPLS backbone link] -> 5:10.255.12.1[CE2-PE2 WAN] -> 6:172.16.20.11[CN2 LAN]
+[2026-05-05 18:16:02]   MPLS label shown in traceroute: NO/NOT SHOWN
+[2026-05-05 18:16:02]   note: Linux traceroute/Mininet may not decode MPLS labels. Use MPLS/OSPF/LDP Check as the main MPLS proof.
+[2026-05-05 18:16:02] [TRACEROUTE SUITE] CSV saved: /home/kiwi/tkm_final/results/csv/mpls_traceroute_paths_20260505_181602.csv
+[2026-05-05 18:16:02] [TRACEROUTE SUMMARY] tested_paths=1, paths_with_backbone_hops=1, paths_showing_mpls_label=0
+[2026-05-05 18:16:02] [TRACEROUTE SUMMARY] No MPLS label was decoded by traceroute. This is acceptable in Linux/Mininet; verify MPLS using mpls_check_*.csv.
+[2026-05-05 18:16:02] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/tkm_final/results
+[2026-05-05 18:16:13] [TRACEROUTE] admin1 -> web1 172.16.100.11
+[2026-05-05 18:16:15]   hop_count=9, backbone_hops=1
+[2026-05-05 18:16:15]   path=1:172.16.20.254[CN2 LAN] -> 2:10.255.12.2[CE2-PE2 WAN] -> 3:*[No reply] -> 4:10.3.4.1[MPLS backbone link] -> 5:10.255.13.1[CE3-PE3 WAN] -> 6:10.30.0.2[Unknown/Transit] -> 7:10.30.2.2[Unknown/Transit] -> 8:10.30.3.1[Unknown/Transit] -> 9:172.16.100.11[CN3 LAN]
+[2026-05-05 18:16:15]   MPLS label shown in traceroute: NO/NOT SHOWN
+[2026-05-05 18:16:15]   note: Linux traceroute/Mininet may not decode MPLS labels. Use MPLS/OSPF/LDP Check as the main MPLS proof.
+[2026-05-05 18:16:15] [TRACEROUTE SUITE] CSV saved: /home/kiwi/tkm_final/results/csv/mpls_traceroute_paths_20260505_181615.csv
+[2026-05-05 18:16:15] [TRACEROUTE SUMMARY] tested_paths=1, paths_with_backbone_hops=1, paths_showing_mpls_label=0
+[2026-05-05 18:16:15] [TRACEROUTE SUMMARY] No MPLS label was decoded by traceroute. This is acceptable in Linux/Mininet; verify MPLS using mpls_check_*.csv.
+[2026-05-05 18:16:15] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/tkm_final/results
+[2026-05-05 18:24:25] [ALL] Running ping/delay/loss suite...
+[2026-05-05 18:24:25] [PING - DELAY/LOSS] host1 -> admin1 172.16.20.11
+[2026-05-05 18:24:25]   Purpose: use ICMP ping to measure reachability, packet loss, and RTT delay.
+[2026-05-05 18:24:25]   Path info: host1(CN1 - Flat) -> admin1(CN2 - 3-layer)
+[2026-05-05 18:24:25]   Parameters: count=20, packet_size=56 bytes, interval=0.2s, timeout_per_packet=2s
+[2026-05-05 18:24:29]   packets: transmitted=20, received=20, success=100.0%, loss=0.0%
+[2026-05-05 18:24:29]   delay_rtt: min=0.105 ms, avg=0.205 ms, max=0.793 ms, mdev=0.143 ms
+[2026-05-05 18:24:29]   conclusion: Reachable, no packet loss
+[2026-05-05 18:24:29] [PING - DELAY/LOSS] host1 -> web1 172.16.100.11
+[2026-05-05 18:24:29]   Purpose: use ICMP ping to measure reachability, packet loss, and RTT delay.
+[2026-05-05 18:24:29]   Path info: host1(CN1 - Flat) -> web1(CN3 - 2-layer Leaf-Spine)
+[2026-05-05 18:24:29]   Parameters: count=20, packet_size=56 bytes, interval=0.2s, timeout_per_packet=2s
+[2026-05-05 18:24:33]   packets: transmitted=20, received=20, success=100.0%, loss=0.0%
+[2026-05-05 18:24:33]   delay_rtt: min=0.117 ms, avg=0.192 ms, max=0.324 ms, mdev=0.046 ms
+[2026-05-05 18:24:33]   conclusion: Reachable, no packet loss
+[2026-05-05 18:24:33] [PING - DELAY/LOSS] admin1 -> web1 172.16.100.11
+[2026-05-05 18:24:33]   Purpose: use ICMP ping to measure reachability, packet loss, and RTT delay.
+[2026-05-05 18:24:33]   Path info: admin1(CN2 - 3-layer) -> web1(CN3 - 2-layer Leaf-Spine)
+[2026-05-05 18:24:33]   Parameters: count=20, packet_size=56 bytes, interval=0.2s, timeout_per_packet=2s
+[2026-05-05 18:24:37]   packets: transmitted=20, received=20, success=100.0%, loss=0.0%
+[2026-05-05 18:24:37]   delay_rtt: min=0.128 ms, avg=0.161 ms, max=0.218 ms, mdev=0.023 ms
+[2026-05-05 18:24:37]   conclusion: Reachable, no packet loss
+[2026-05-05 18:24:37] [PING SUITE] CSV saved: /home/kiwi/tkm_final/results/csv/performance_ping_delay_loss_20260505_182437.csv
+[2026-05-05 18:24:37] [PLOT] /home/kiwi/tkm_final/results/images/delay_packet_loss_20260505_182437.png
+[2026-05-05 18:24:37] [PING SUMMARY] tested_paths=3, reachable_paths=3, paths_without_packet_loss=3, avg_delay_all_paths=0.186 ms
+[2026-05-05 18:24:37] [ALL] Running throughput suite...
+[2026-05-05 18:24:37] [THROUGHPUT TCP] host1 -> admin1 172.16.20.11, duration=10s, parallel_streams=4
+[2026-05-05 18:24:37]   Purpose: use TCP iperf to measure maximum usable bandwidth between two branches/endpoints.
+[2026-05-05 18:24:37]   Path info: host1(CN1 - Flat) -> admin1(CN2 - 3-layer)
+[2026-05-05 18:24:37]   Step 1/4: Stop old iperf processes if they exist.
+[2026-05-05 18:24:38]   Step 2/4: Start TCP iperf server on destination.
+[2026-05-05 18:24:39]   Step 3/4: Run TCP iperf client from source.
+[2026-05-05 18:24:49]   Step 4/4: Stop iperf and parse throughput.
+[2026-05-05 18:24:49]   measured_throughput=34775.00 Mbps (34.775 Gbps)
+[2026-05-05 18:24:49]   parallel_streams=4, duration=10s
+[2026-05-05 18:24:49]   conclusion=High throughput
+[2026-05-05 18:24:49] [THROUGHPUT TCP] host1 -> web1 172.16.100.11, duration=10s, parallel_streams=4
+[2026-05-05 18:24:49]   Purpose: use TCP iperf to measure maximum usable bandwidth between two branches/endpoints.
+[2026-05-05 18:24:49]   Path info: host1(CN1 - Flat) -> web1(CN3 - 2-layer Leaf-Spine)
+[2026-05-05 18:24:49]   Step 1/4: Stop old iperf processes if they exist.
+[2026-05-05 18:24:49]   Step 2/4: Start TCP iperf server on destination.
+[2026-05-05 18:24:50]   Step 3/4: Run TCP iperf client from source.
+[2026-05-05 18:25:00]   Step 4/4: Stop iperf and parse throughput.
+[2026-05-05 18:25:00]   measured_throughput=25776.00 Mbps (25.776 Gbps)
+[2026-05-05 18:25:00]   parallel_streams=4, duration=10s
+[2026-05-05 18:25:00]   conclusion=High throughput
+[2026-05-05 18:25:00] [THROUGHPUT TCP] admin1 -> web1 172.16.100.11, duration=10s, parallel_streams=4
+[2026-05-05 18:25:00]   Purpose: use TCP iperf to measure maximum usable bandwidth between two branches/endpoints.
+[2026-05-05 18:25:00]   Path info: admin1(CN2 - 3-layer) -> web1(CN3 - 2-layer Leaf-Spine)
+[2026-05-05 18:25:00]   Step 1/4: Stop old iperf processes if they exist.
+[2026-05-05 18:25:01]   Step 2/4: Start TCP iperf server on destination.
+[2026-05-05 18:25:02]   Step 3/4: Run TCP iperf client from source.
+[2026-05-05 18:25:12]   Step 4/4: Stop iperf and parse throughput.
+[2026-05-05 18:25:12]   measured_throughput=28489.00 Mbps (28.489 Gbps)
+[2026-05-05 18:25:12]   parallel_streams=4, duration=10s
+[2026-05-05 18:25:12]   conclusion=High throughput
+[2026-05-05 18:25:12] [THROUGHPUT SUITE] CSV saved: /home/kiwi/tkm_final/results/csv/performance_throughput_20260505_182512.csv
+[2026-05-05 18:25:12] [PLOT] /home/kiwi/tkm_final/results/images/throughput_comparison_20260505_182512.png
+[2026-05-05 18:25:12] [THROUGHPUT SUMMARY] tested_paths=3, avg=29680.00 Mbps, min=25776.00 Mbps, max=34775.00 Mbps
+[2026-05-05 18:25:12] [ALL] Running jitter suite...
+[2026-05-05 18:25:12] [JITTER UDP] host1 -> admin1 172.16.20.11, duration=10s, target_bw=20M
+[2026-05-05 18:25:12]   Purpose: use UDP iperf to measure jitter, UDP packet loss, and delivered UDP throughput.
+[2026-05-05 18:25:12]   Step 1/3: Start UDP iperf server on destination.
+[2026-05-05 18:25:13]   Step 2/3: Send UDP traffic from source to destination.
+[2026-05-05 18:25:23]   Step 3/3: Stop iperf and parse jitter/loss result.
+[2026-05-05 18:25:24]   target_udp_bandwidth=20M (20.0 Mbps)
+[2026-05-05 18:25:24]   measured: udp_throughput=21.00 Mbps, jitter=0.01 ms, udp_loss=0.0%
+[2026-05-05 18:25:24]   udp_efficiency=105.0%, conclusion=Good UDP stability
+[2026-05-05 18:25:24] [JITTER UDP] host1 -> web1 172.16.100.11, duration=10s, target_bw=20M
+[2026-05-05 18:25:24]   Purpose: use UDP iperf to measure jitter, UDP packet loss, and delivered UDP throughput.
+[2026-05-05 18:25:24]   Step 1/3: Start UDP iperf server on destination.
+[2026-05-05 18:25:25]   Step 2/3: Send UDP traffic from source to destination.
+[2026-05-05 18:25:35]   Step 3/3: Stop iperf and parse jitter/loss result.
+[2026-05-05 18:25:35]   target_udp_bandwidth=20M (20.0 Mbps)
+[2026-05-05 18:25:35]   measured: udp_throughput=21.00 Mbps, jitter=0.011 ms, udp_loss=0.0%
+[2026-05-05 18:25:35]   udp_efficiency=105.0%, conclusion=Good UDP stability
+[2026-05-05 18:25:35] [JITTER UDP] admin1 -> web1 172.16.100.11, duration=10s, target_bw=20M
+[2026-05-05 18:25:35]   Purpose: use UDP iperf to measure jitter, UDP packet loss, and delivered UDP throughput.
+[2026-05-05 18:25:35]   Step 1/3: Start UDP iperf server on destination.
+[2026-05-05 18:25:36]   Step 2/3: Send UDP traffic from source to destination.
+[2026-05-05 18:25:46]   Step 3/3: Stop iperf and parse jitter/loss result.
+[2026-05-05 18:25:47]   target_udp_bandwidth=20M (20.0 Mbps)
+[2026-05-05 18:25:47]   measured: udp_throughput=21.00 Mbps, jitter=0.011 ms, udp_loss=0.0%
+[2026-05-05 18:25:47]   udp_efficiency=105.0%, conclusion=Good UDP stability
+[2026-05-05 18:25:47] [JITTER SUITE] CSV saved: /home/kiwi/tkm_final/results/csv/performance_jitter_udp_20260505_182547.csv
+[2026-05-05 18:25:47] [PLOT] /home/kiwi/tkm_final/results/images/jitter_comparison_20260505_182547.png
+[2026-05-05 18:25:47] [JITTER SUMMARY] tested_paths=3, paths_without_udp_loss=3, good_udp_stability=3
+[2026-05-05 18:25:47] [ALL] Running stress suite...
+[2026-05-05 18:25:47] [STRESS] host1 -> admin1 172.16.20.11, duration=20s, parallel=8
+[2026-05-05 18:25:47]   Step 1/3: Baseline ping before load, used as normal-condition reference.
+[2026-05-05 18:25:49]   baseline: loss=0.0%, avg_delay=0.224 ms, mdev=0.192 ms
+[2026-05-05 18:25:49]   Step 2/3: Start TCP iperf load in background.
+[2026-05-05 18:25:50]   Step 3/3: Ping while iperf load is running, used as stress-condition measurement.
+[2026-05-05 18:26:11]   stress: throughput=35187.00 Mbps, loss=0.0%, avg_delay=0.054 ms, mdev=0.017 ms
+[2026-05-05 18:26:11]   comparison: loss_increase=0.0%, delay_increase=-0.17 ms
+[2026-05-05 18:26:11]   conclusion: Stable under load
+[2026-05-05 18:26:11] [STRESS] host1 -> web1 172.16.100.11, duration=20s, parallel=8
+[2026-05-05 18:26:11]   Step 1/3: Baseline ping before load, used as normal-condition reference.
+[2026-05-05 18:26:13]   baseline: loss=0.0%, avg_delay=0.191 ms, mdev=0.035 ms
+[2026-05-05 18:26:13]   Step 2/3: Start TCP iperf load in background.
+[2026-05-05 18:26:14]   Step 3/3: Ping while iperf load is running, used as stress-condition measurement.
+[2026-05-05 18:26:36]   stress: throughput=31574.00 Mbps, loss=0.0%, avg_delay=0.053 ms, mdev=0.012 ms
+[2026-05-05 18:26:36]   comparison: loss_increase=0.0%, delay_increase=-0.138 ms
+[2026-05-05 18:26:36]   conclusion: Stable under load
+[2026-05-05 18:26:36] [STRESS] admin1 -> web1 172.16.100.11, duration=20s, parallel=8
+[2026-05-05 18:26:36]   Step 1/3: Baseline ping before load, used as normal-condition reference.
+[2026-05-05 18:26:38]   baseline: loss=0.0%, avg_delay=0.194 ms, mdev=0.064 ms
+[2026-05-05 18:26:38]   Step 2/3: Start TCP iperf load in background.
+[2026-05-05 18:26:39]   Step 3/3: Ping while iperf load is running, used as stress-condition measurement.
+[2026-05-05 18:27:00]   stress: throughput=29652.00 Mbps, loss=0.0%, avg_delay=0.055 ms, mdev=0.016 ms
+[2026-05-05 18:27:00]   comparison: loss_increase=0.0%, delay_increase=-0.139 ms
+[2026-05-05 18:27:00]   conclusion: Stable under load
+[2026-05-05 18:27:00] [STRESS SUITE] CSV saved: /home/kiwi/tkm_final/results/csv/performance_stress_loss_20260505_182700.csv
+[2026-05-05 18:27:00] [PLOT] /home/kiwi/tkm_final/results/images/stress_packet_loss_20260505_182700.png
+[2026-05-05 18:27:00] [STRESS SUMMARY] tested_paths=3, paths_without_packet_loss=3, stable_under_load=3
+[2026-05-05 18:27:00] [ALL] Running traceroute/MPLS path suite...
+[2026-05-05 18:27:00] [TRACEROUTE] host1 -> admin1 172.16.20.11
+[2026-05-05 18:27:02]   hop_count=6, backbone_hops=1
+[2026-05-05 18:27:02]   path=1:172.16.10.254[CN1 LAN] -> 2:10.255.11.2[CE1-PE1 WAN] -> 3:*[No reply] -> 4:10.2.3.1[MPLS backbone link] -> 5:10.255.12.1[CE2-PE2 WAN] -> 6:172.16.20.11[CN2 LAN]
+[2026-05-05 18:27:02]   MPLS label shown in traceroute: NO/NOT SHOWN
+[2026-05-05 18:27:02]   note: Linux traceroute/Mininet may not decode MPLS labels. Use MPLS/OSPF/LDP Check as the main MPLS proof.
+[2026-05-05 18:27:02] [TRACEROUTE] host1 -> web1 172.16.100.11
+[2026-05-05 18:27:04]   hop_count=10, backbone_hops=1
+[2026-05-05 18:27:04]   path=1:172.16.10.254[CN1 LAN] -> 2:10.255.11.2[CE1-PE1 WAN] -> 3:*[No reply] -> 4:*[No reply] -> 5:10.3.4.1[MPLS backbone link] -> 6:10.255.13.1[CE3-PE3 WAN] -> 7:10.30.0.2[Unknown/Transit] -> 8:10.30.2.2[Unknown/Transit] -> 9:10.30.3.1[Unknown/Transit] -> 10:172.16.100.11[CN3 LAN]
+[2026-05-05 18:27:04]   MPLS label shown in traceroute: NO/NOT SHOWN
+[2026-05-05 18:27:04]   note: Linux traceroute/Mininet may not decode MPLS labels. Use MPLS/OSPF/LDP Check as the main MPLS proof.
+[2026-05-05 18:27:04] [TRACEROUTE] admin1 -> web1 172.16.100.11
+[2026-05-05 18:27:06]   hop_count=9, backbone_hops=1
+[2026-05-05 18:27:06]   path=1:172.16.20.254[CN2 LAN] -> 2:10.255.12.2[CE2-PE2 WAN] -> 3:*[No reply] -> 4:10.3.4.1[MPLS backbone link] -> 5:10.255.13.1[CE3-PE3 WAN] -> 6:10.30.0.2[Unknown/Transit] -> 7:10.30.2.2[Unknown/Transit] -> 8:10.30.3.1[Unknown/Transit] -> 9:172.16.100.11[CN3 LAN]
+[2026-05-05 18:27:06]   MPLS label shown in traceroute: NO/NOT SHOWN
+[2026-05-05 18:27:06]   note: Linux traceroute/Mininet may not decode MPLS labels. Use MPLS/OSPF/LDP Check as the main MPLS proof.
+[2026-05-05 18:27:06] [TRACEROUTE SUITE] CSV saved: /home/kiwi/tkm_final/results/csv/mpls_traceroute_paths_20260505_182706.csv
+[2026-05-05 18:27:06] [TRACEROUTE SUMMARY] tested_paths=3, paths_with_backbone_hops=3, paths_showing_mpls_label=0
+[2026-05-05 18:27:06] [TRACEROUTE SUMMARY] No MPLS label was decoded by traceroute. This is acceptable in Linux/Mininet; verify MPLS using mpls_check_*.csv.
+[2026-05-05 18:27:06] [ALL] Running MPLS/OSPF/LDP check...
+[2026-05-05 18:27:06] [MPLS CHECK] Checking OSPF/LDP/MPLS on PE/P routers...
+[2026-05-05 18:27:07]   pe1: alias=pea, OSPF_full=2, LDP_hint=2, MPLS_labels=36, branch_routes=7
+[2026-05-05 18:27:07]   pe2: alias=peb, OSPF_full=2, LDP_hint=2, MPLS_labels=30, branch_routes=7
+[2026-05-05 18:27:08]   pe3: alias=pec, OSPF_full=2, LDP_hint=2, MPLS_labels=36, branch_routes=7
+[2026-05-05 18:27:08]   p1: alias=pa, OSPF_full=4, LDP_hint=4, MPLS_labels=33, branch_routes=0
+[2026-05-05 18:27:09]   p2: alias=pb, OSPF_full=4, LDP_hint=4, MPLS_labels=33, branch_routes=0
+[2026-05-05 18:27:09]   p3: alias=pc, OSPF_full=5, LDP_hint=5, MPLS_labels=30, branch_routes=0
+[2026-05-05 18:27:10]   p4: alias=pd, OSPF_full=5, LDP_hint=5, MPLS_labels=30, branch_routes=0
+[2026-05-05 18:27:10] [MPLS CHECK] CSV saved: /home/kiwi/tkm_final/results/csv/mpls_check_20260505_182710.csv
+[2026-05-05 18:27:10] [ALL] Running CN3 OSPF check...
+[2026-05-05 18:27:10] [CN3 OSPF CHECK] Checking OSPF on CN3 spine/leaf routers...
+[2026-05-05 18:27:10]   ce3: pathspace=ce3cn3, OSPF_full=1, OSPF_routes=20
+[2026-05-05 18:27:11]   spine1: pathspace=s31, OSPF_full=4, OSPF_routes=22
+[2026-05-05 18:27:11]   spine2: pathspace=s32, OSPF_full=4, OSPF_routes=22
+[2026-05-05 18:27:11]   leaf1: pathspace=l31, OSPF_full=3, OSPF_routes=22
+[2026-05-05 18:27:11]   leaf2: pathspace=l32, OSPF_full=2, OSPF_routes=22
+[2026-05-05 18:27:12]   leaf3: pathspace=l33, OSPF_full=2, OSPF_routes=22
+[2026-05-05 18:27:12]   leaf4: pathspace=l34, OSPF_full=2, OSPF_routes=22
+[2026-05-05 18:27:12] [CN3 OSPF CHECK] CSV saved: /home/kiwi/tkm_final/results/csv/cn3_ospf_check_20260505_182712.csv
+[2026-05-05 18:27:12] [REPORT SUMMARY] CSV saved: /home/kiwi/tkm_final/results/csv/REPORT_SUMMARY_performance_20260505_182712.csv
+[2026-05-05 18:27:12] [REPORT TEMPLATE] saved: /home/kiwi/tkm_final/results/REPORT_ANALYSIS_TEMPLATE_20260505_182712.txt
+[2026-05-05 18:27:12] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/tkm_final/results
+[2026-05-05 20:01:11] [PING - DELAY/LOSS] host1 -> host2 172.16.10.12
+[2026-05-05 20:01:11]   Purpose: use ICMP ping to measure reachability, packet loss, and RTT delay.
+[2026-05-05 20:01:11]   Path info: host1(CN1 - Flat) -> host2(CN1 - Flat)
+[2026-05-05 20:01:11]   Parameters: count=20, packet_size=56 bytes, interval=0.2s, timeout_per_packet=2s
+[2026-05-05 20:01:15]   packets: transmitted=20, received=20, success=100.0%, loss=0.0%
+[2026-05-05 20:01:15]   delay_rtt: min=0.051 ms, avg=0.116 ms, max=0.875 ms, mdev=0.175 ms
+[2026-05-05 20:01:15]   conclusion: Reachable, no packet loss
+[2026-05-05 20:01:15] [PING SUITE] CSV saved: /home/kiwi/tkm_final/results/csv/performance_ping_delay_loss_20260505_200115.csv
+[2026-05-05 20:01:15] [PLOT] /home/kiwi/tkm_final/results/images/delay_packet_loss_20260505_200115.png
+[2026-05-05 20:01:15] [PING SUMMARY] tested_paths=1, reachable_paths=1, paths_without_packet_loss=1, avg_delay_all_paths=0.116 ms
+[2026-05-05 20:01:15] Hoàn tất. Kết quả nằm trong thư mục: /home/kiwi/tkm_final/results

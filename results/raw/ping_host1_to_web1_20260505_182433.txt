@@ -1,0 +1,25 @@
+PING 172.16.100.11 (172.16.100.11) 56(84) bytes of data.
+64 bytes from 172.16.100.11: icmp_seq=1 ttl=55 time=0.220 ms
+64 bytes from 172.16.100.11: icmp_seq=2 ttl=55 time=0.234 ms
+64 bytes from 172.16.100.11: icmp_seq=3 ttl=55 time=0.169 ms
+64 bytes from 172.16.100.11: icmp_seq=4 ttl=55 time=0.231 ms
+64 bytes from 172.16.100.11: icmp_seq=5 ttl=55 time=0.156 ms
+64 bytes from 172.16.100.11: icmp_seq=6 ttl=55 time=0.117 ms
+64 bytes from 172.16.100.11: icmp_seq=7 ttl=55 time=0.202 ms
+64 bytes from 172.16.100.11: icmp_seq=8 ttl=55 time=0.214 ms
+64 bytes from 172.16.100.11: icmp_seq=9 ttl=55 time=0.324 ms
+64 bytes from 172.16.100.11: icmp_seq=10 ttl=55 time=0.238 ms
+64 bytes from 172.16.100.11: icmp_seq=11 ttl=55 time=0.212 ms
+64 bytes from 172.16.100.11: icmp_seq=12 ttl=55 time=0.198 ms
+64 bytes from 172.16.100.11: icmp_seq=13 ttl=55 time=0.169 ms
+64 bytes from 172.16.100.11: icmp_seq=14 ttl=55 time=0.150 ms
+64 bytes from 172.16.100.11: icmp_seq=15 ttl=55 time=0.170 ms
+64 bytes from 172.16.100.11: icmp_seq=16 ttl=55 time=0.183 ms
+64 bytes from 172.16.100.11: icmp_seq=17 ttl=55 time=0.228 ms
+64 bytes from 172.16.100.11: icmp_seq=18 ttl=55 time=0.142 ms
+64 bytes from 172.16.100.11: icmp_seq=19 ttl=55 time=0.150 ms
+64 bytes from 172.16.100.11: icmp_seq=20 ttl=55 time=0.145 ms
+
+--- 172.16.100.11 ping statistics ---
+20 packets transmitted, 20 received, 0% packet loss, time 3951ms
+rtt min/avg/max/mdev = 0.117/0.192/0.324/0.046 ms

@@ -1,0 +1,14 @@
+------------------------------------------------------------
+Client connecting to 172.16.100.11, TCP port 5001
+TCP window size: 85.3 KByte (default)
+------------------------------------------------------------
+[  1] local 172.16.10.11 port 41626 connected with 172.16.100.11 port 5001 (icwnd/mss/irtt=14/1448/125)
+[  3] local 172.16.10.11 port 41650 connected with 172.16.100.11 port 5001 (icwnd/mss/irtt=14/1448/39)
+[  2] local 172.16.10.11 port 41636 connected with 172.16.100.11 port 5001 (icwnd/mss/irtt=14/1448/95)
+[  4] local 172.16.10.11 port 41642 connected with 172.16.100.11 port 5001 (icwnd/mss/irtt=14/1448/40)
+[ ID] Interval       Transfer     Bandwidth
+[  2] 0.0000-10.0141 sec  9393 MBytes  7868 Mbits/sec
+[  4] 0.0000-10.0130 sec  7647 MBytes  6406 Mbits/sec
+[  3] 0.0000-10.0134 sec  6897 MBytes  5778 Mbits/sec
+[  1] 0.0000-10.0125 sec  6801 MBytes  5698 Mbits/sec
+[SUM] 0.0000-10.0034 sec  30738 MBytes  25776 Mbits/sec

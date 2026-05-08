@@ -1,0 +1,5 @@
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.253.3.11       1 Full/-          4h08m16s          33.933s 10.30.7.2       leaf4-eth0:10.30.7.1                 0     0     0
+10.253.3.12       1 Full/-          4h08m16s          33.933s 10.30.8.2       leaf4-eth1:10.30.8.1                 0     0     0
+

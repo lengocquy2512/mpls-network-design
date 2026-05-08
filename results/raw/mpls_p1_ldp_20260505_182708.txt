@@ -1,0 +1,5 @@
+AF   ID              State       Remote Address    Uptime
+ipv4 10.254.0.2      OPERATIONAL 10.254.0.2      04:07:44
+ipv4 10.254.0.3      OPERATIONAL 10.254.0.3      04:07:44
+ipv4 10.254.0.4      OPERATIONAL 10.254.0.4      04:07:44
+ipv4 10.254.1.1      OPERATIONAL 10.254.1.1      04:07:44

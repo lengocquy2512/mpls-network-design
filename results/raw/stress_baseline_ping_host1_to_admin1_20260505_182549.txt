@@ -1,0 +1,15 @@
+PING 172.16.20.11 (172.16.20.11) 56(84) bytes of data.
+64 bytes from 172.16.20.11: icmp_seq=1 ttl=59 time=0.795 ms
+64 bytes from 172.16.20.11: icmp_seq=2 ttl=59 time=0.184 ms
+64 bytes from 172.16.20.11: icmp_seq=3 ttl=59 time=0.135 ms
+64 bytes from 172.16.20.11: icmp_seq=4 ttl=59 time=0.184 ms
+64 bytes from 172.16.20.11: icmp_seq=5 ttl=59 time=0.181 ms
+64 bytes from 172.16.20.11: icmp_seq=6 ttl=59 time=0.177 ms
+64 bytes from 172.16.20.11: icmp_seq=7 ttl=59 time=0.114 ms
+64 bytes from 172.16.20.11: icmp_seq=8 ttl=59 time=0.191 ms
+64 bytes from 172.16.20.11: icmp_seq=9 ttl=59 time=0.176 ms
+64 bytes from 172.16.20.11: icmp_seq=10 ttl=59 time=0.111 ms
+
+--- 172.16.20.11 ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 1865ms
+rtt min/avg/max/mdev = 0.111/0.224/0.795/0.192 ms

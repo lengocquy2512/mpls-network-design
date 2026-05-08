@@ -1,0 +1,3 @@
+10.254.1.1 nhid 59 proto ospf metric 20 
+10.254.1.2 nhid 71 proto ospf metric 20 
+10.254.1.3 nhid 48 via 10.3.2.1 dev p2-eth3 proto ospf metric 20 

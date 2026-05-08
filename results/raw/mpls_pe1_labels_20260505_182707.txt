@@ -1,0 +1,36 @@
+17 via inet 10.1.1.2 dev pe1-eth0 proto ldp 
+18 proto ldp 
+	nexthop via inet 10.1.3.2 dev pe1-eth1 
+	nexthop via inet 10.1.1.2 dev pe1-eth0 
+19 via inet 10.1.1.2 dev pe1-eth0 proto ldp 
+20 via inet 10.1.3.2 dev pe1-eth1 proto ldp 
+21 proto ldp 
+	nexthop as to 24 via inet 10.1.3.2 dev pe1-eth1 
+	nexthop as to 17 via inet 10.1.1.2 dev pe1-eth0 
+22 via inet 10.1.3.2 dev pe1-eth1 proto ldp 
+23 via inet 10.1.3.2 dev pe1-eth1 proto ldp 
+24 proto ldp 
+	nexthop as to 17 via inet 10.1.3.2 dev pe1-eth1 
+	nexthop as to 21 via inet 10.1.1.2 dev pe1-eth0 
+25 proto ldp 
+	nexthop as to 22 via inet 10.1.1.2 dev pe1-eth0 
+	nexthop as to 25 via inet 10.1.3.2 dev pe1-eth1 
+26 proto ldp 
+	nexthop as to 26 via inet 10.1.3.2 dev pe1-eth1 
+	nexthop as to 23 via inet 10.1.1.2 dev pe1-eth0 
+27 via inet 10.1.1.2 dev pe1-eth0 proto ldp 
+28 proto ldp 
+	nexthop as to 24 via inet 10.1.1.2 dev pe1-eth0 
+	nexthop as to 28 via inet 10.1.3.2 dev pe1-eth1 
+29 via inet 10.1.3.2 dev pe1-eth1 proto ldp 
+30 proto ldp 
+	nexthop as to 29 via inet 10.1.3.2 dev pe1-eth1 
+	nexthop as to 26 via inet 10.1.1.2 dev pe1-eth0 
+31 as to 19 via inet 10.1.3.2 dev pe1-eth1 proto ldp 
+32 proto ldp 
+	nexthop as to 29 via inet 10.1.1.2 dev pe1-eth0 
+	nexthop as to 30 via inet 10.1.3.2 dev pe1-eth1 
+39 as to 21 via inet 10.1.3.2 dev pe1-eth1 proto ldp 
+40 proto ldp 
+	nexthop as to 32 via inet 10.1.1.2 dev pe1-eth0 
+	nexthop as to 31 via inet 10.1.3.2 dev pe1-eth1 
